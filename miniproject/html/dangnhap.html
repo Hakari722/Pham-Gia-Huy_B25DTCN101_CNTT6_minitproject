@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/dang nhap.css">
+</head>
+<body>
+     <div class="container" id="login-form">
+        <div class="card login-card">
+            <h2><i class="icon-lock"></i> 🔐 Sign In</h2>
+            <div class="input-group">
+                <input type="text" id="login-email" placeholder="email here ...">
+                <div id="login-email-error" class="error-text"></div>
+
+                <input type="password" id="login-password" placeholder="Password here ...">
+                <div id="login-password-error" class="error-text"></div>
+            </div>
+            <button class="btn btn-login" onclick="handleLogin()">Sign In</button>
+            <p class="footer-text">You don’t have account?  <a href="dangky.html">Sign Up Now</a></p>
+        </div>
+    </div>
+
+    <script src="../js/dangnhap.js"></script>
+</body>
+</html>
